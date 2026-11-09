@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+    @model RaceDay.Mvc.Controllers.CreateEventRequest
+
+    <h1>Create Event</h1>
+    <form asp-action="CreateEvent" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label>Name</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+        <!-- Add other fields (Date, Location, Distance, etc.) -->
+
+        <div class="mb-3">
+            <label>Event Banner</label>
+            <input type="file" name="banner" class="form-control" accept="image/*" />
+        </div>
+        <button class="btn btn-success mt-3" type="submit">Create Event</button>
+    </form>
+</body>
+</html>
